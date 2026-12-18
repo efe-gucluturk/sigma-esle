@@ -1,0 +1,16 @@
+title: Sahte Ornek - Supheli whoami
+id: 11111111-2222-3333-4444-555555555555
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith: '\cmd.exe'
+    selection_cmd:
+        CommandLine|contains:
+            - 'whoami'
+            - 'net user'
+    filter_ok:
+        ParentImage|endswith: '\bakim.exe'
+    condition: selection_img and selection_cmd and not filter_ok
+level: medium

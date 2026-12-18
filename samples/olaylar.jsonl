@@ -1,0 +1,5 @@
+{"Image":"C:\\Windows\\System32\\cmd.exe","CommandLine":"cmd.exe /c whoami","ParentImage":"C:\\Windows\\explorer.exe"}
+{"Image":"C:\\Windows\\System32\\cmd.exe","CommandLine":"cmd.exe /c dir","ParentImage":"C:\\Windows\\explorer.exe"}
+{"Image":"C:\\Windows\\System32\\cmd.exe","CommandLine":"cmd.exe /c whoami","ParentImage":"C:\\Tools\\bakim.exe"}
+{"Image":"C:\\Windows\\System32\\cmd.exe","CommandLine":"cmd /c NET USER admin","ParentImage":"C:\\x\\a.exe"}
+bozuk satir
